@@ -120,7 +120,7 @@ public class RoleController extends ScaffoldForPlatform implements ITreeAbility,
     @Override
     public ModuleConfig getModuleConfig() {
         return ModuleConfig.ofName("角色管理")
-            .setTable("auth_role")
+            .setTable(getSchemaDotTable())
             .setUrl("platform/role/index")
             .setAlias(MODULE_ALIAS)
             .addAction(new ModuleAction("assign", "分配", ModuleAction.TypeLike.UPDATE))
