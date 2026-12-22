@@ -1,7 +1,6 @@
 [versions]
-testcontainers-core = "2.0.2"
-testcontainers = "1.21.3"
-quarkus = "3.27.1"
+testcontainers = "2.0.4"
+quarkus = "3.33.5.1"
 yasson = "3.0.4"
 bcprov = "1.82"
 caffeine = "3.2.3"
@@ -9,9 +8,9 @@ codec = "1.20.0"
 muyun-database = "2.26.6"
 
 [libraries]
-testcontainers = { module = "org.testcontainers:testcontainers", version.ref = "testcontainers-core" }
-testcontainers-postgresql = { module = "org.testcontainers:postgresql", version.ref = "testcontainers" }
-testcontainers-junit-jupiter = { module = "org.testcontainers:junit-jupiter", version.ref = "testcontainers" }
+testcontainers = { module = "org.testcontainers:testcontainers", version.ref = "testcontainers" }
+testcontainers-postgresql = { module = "org.testcontainers:testcontainers-postgresql", version.ref = "testcontainers" }
+testcontainers-junit-jupiter = { module = "org.testcontainers:testcontainers-junit-jupiter", version.ref = "testcontainers" }
 
 quarkus-platform-bom = { module = "io.quarkus.platform:quarkus-bom", version.ref = "quarkus" }
 yasson = { module = "org.eclipse:yasson", version.ref = "yasson" }

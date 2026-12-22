@@ -21,6 +21,6 @@ dependencies {
     api(libs.bcprov)
     api(libs.caffeine)
 
-    testImplementation("io.quarkus:quarkus-junit5")
+    testImplementation("io.quarkus:quarkus-junit")
     testImplementation("io.rest-assured:rest-assured")
 }
