@@ -1,16 +1,16 @@
 package net.ximatai.muyun.test.testcontainers;
 
 import io.quarkus.test.common.QuarkusTestResourceLifecycleManager;
-import org.testcontainers.containers.PostgreSQLContainer;
+import org.testcontainers.postgresql.PostgreSQLContainer;
 
 import java.util.Map;
 
 public class PostgresTestResource implements QuarkusTestResourceLifecycleManager {
 
-    private static final String POSTGRES_IMAGE = "postgres:18.1-alpine";
+    private static final String POSTGRES_IMAGE = "postgres:18-alpine";
 
     // 使用静态变量确保所有测试类共享一个实例
-    private static final PostgreSQLContainer<?> POSTGRES = new PostgreSQLContainer<>(POSTGRES_IMAGE).withReuse(true);
+    private static final PostgreSQLContainer POSTGRES = new PostgreSQLContainer(POSTGRES_IMAGE).withReuse(true);
 
     @Override
     public Map<String, String> start() {

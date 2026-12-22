@@ -2,12 +2,6 @@ plugins {
     alias(libs.plugins.quarkus)
 }
 
-configurations.all {
-    resolutionStrategy {
-        force(libs.testcontainers)
-    }
-}
-
 tasks.named<Jar>("sourcesJar") {
     dependsOn(tasks.named("compileQuarkusGeneratedSourcesJava"))
 }
@@ -36,7 +30,7 @@ dependencies {
     implementation(project(":muyun-log"))
     implementation(project(":muyun-fileserver"))
 
-    testImplementation("io.quarkus:quarkus-junit5")
+    testImplementation("io.quarkus:quarkus-junit")
     testImplementation("io.rest-assured:rest-assured")
 
     testImplementation("io.quarkus:quarkus-agroal")
